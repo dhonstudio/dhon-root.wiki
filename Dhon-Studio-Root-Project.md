@@ -4,7 +4,7 @@
 | Dev Team | Dhon Studio's Team |
 | Tech Lead | DON |
 | Developers | DON |
-| Testers |  |
+| Testers | DON |
 | Stakeholders | Dhon Studio's Users and Visitor |
 | Target Release | Oktober 2022 |
 
